@@ -1,0 +1,6 @@
+* [Home](https://github.com/FranciscoGuilherme/NodeApi/wiki)
+* [Configurações do ambiente](https://github.com/FranciscoGuilherme/NodeApi/wiki/Configura%C3%A7%C3%B5es-do-ambiente)
+  * [Instalação das dependências](https://github.com/FranciscoGuilherme/NodeApi/wiki/Configura%C3%A7%C3%B5es-do-ambiente#instalacao-das-dependencias)
+  * [Variáveis de ambiente](https://github.com/FranciscoGuilherme/NodeApi/wiki/Configura%C3%A7%C3%B5es-do-ambiente#variaveis-de-ambiente)
+  * [Camada de persistência](https://github.com/FranciscoGuilherme/NodeApi/wiki/Configura%C3%A7%C3%B5es-do-ambiente#camada-de-persistencia)
+  * [Execução](https://github.com/FranciscoGuilherme/NodeApi/wiki/Configura%C3%A7%C3%B5es-do-ambiente#execucao)
